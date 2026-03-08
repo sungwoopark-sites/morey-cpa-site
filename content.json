@@ -1,0 +1,74 @@
+{
+  "business_name": "Morey CPA & Associates, Inc.",
+  "tagline": "Accounting and Tax Services You Can Count On",
+  "phone": "949-485-2011",
+  "fax": "949-777-6228",
+  "email": "jmorey@cpamorey.com",
+  "address": "665 Camino De Los Mares, Suite 306, San Clemente, CA 92673",
+  "hours": "9am-5pm Monday-Friday. After hours appointments available.",
+  "services": [
+    "Small Business Accounting",
+    "Business Valuations",
+    "High Net Worth Individuals",
+    "Incorporation Services",
+    "Outsourced Accounting",
+    "Outsourced CFO and Controller Services",
+    "Payroll Services",
+    "QuickBooks Services",
+    "Tax Planning",
+    "Tax Preparation",
+    "Business Tax Preparation",
+    "Income Tax Preparation for Individuals",
+    "IRS Tax Problem Resolution",
+    "Multi-State Tax Services",
+    "State and Local Taxes",
+    "International Tax Services",
+    "Accounting for Architects and Engineers",
+    "Accounting for Dentists",
+    "Accounting for Doctors",
+    "Accounting for Real Estate",
+    "Accounting for Self Storage Facilities",
+    "Accounting for Veterinary Practices"
+  ],
+  "about_text": "Morey CPA & Associates, Inc. is a California CPA firm working with business owners and individuals. We have years of real world experience providing accounting services for all kinds of small businesses including bookkeeping, tax planning and new business advisory. Whether you're looking for a full package of accounting and bookkeeping solutions for a growing business or annual tax return preparation as an individual, our goal is to form a long-lasting professional relationship.",
+  "team_members": [
+    {
+      "name": "Jerry H. Morey",
+      "title": "CPA, Founder and President",
+      "bio": "Graduate of California State University, Fullerton (B.A. Business Administration). Licensed CPA for 20+ years. AICPA member 20+ years. California Society of CPAs member 20+ years. Association for Corporate Growth member. Mission Hospital Foundation Board member and Finance Committee member. Former Controller/CFO at Metagenics (grew company from $23M to $280M revenue; sold to Amway 2009). Former interim CFO, American Career College & West Coast University (2012-2014). Current Board Director, Metagenics ($300M Amway subsidiary). Named 'CFO of the Year' by OC Business Journal & CA Society of CPAs (2010). Holds Certified Tax Planner (CTP) designation."
+    }
+  ],
+  "testimonials": [],
+  "additional_offices": [
+    {
+      "city": "Newport Beach",
+      "address": "4590 MacArthur Boulevard, Suite 500, Newport Beach, CA 92660",
+      "phone": "949-759-5626"
+    },
+    {
+      "city": "San Diego",
+      "address": "402 West Broadway, Suite 400 - #3743, San Diego, CA 92101",
+      "phone": "619-782-9131"
+    },
+    {
+      "city": "Los Angeles",
+      "address": "11400 West Olympic Blvd, Suite 200 PMB 222, Los Angeles, CA 90064",
+      "phone": "310-796-7811"
+    }
+  ],
+  "social_links": {
+    "facebook": "https://www.facebook.com/cpamorey",
+    "twitter": "https://twitter.com/cpamorey",
+    "linkedin": "https://www.linkedin.com/company/cpamorey",
+    "yelp": "https://www.yelp.com/biz/morey-and-associates-san-clemente"
+  },
+  "brand_colors": {
+    "primary": "#1e3a5c",
+    "secondary": "#c9a84c",
+    "note": "Original site did not expose CSS hex values; professional navy/gold palette applied based on CPA firm conventions"
+  },
+  "images_downloaded": [
+    "assets/images/logo.jpg"
+  ],
+  "scraping_notes": "Original site uses Build Your Firm CPA template builder. Only one image was discoverable via WebFetch (logo). Site likely uses JS-loaded stock images from the template. No hero photos were extractable."
+}

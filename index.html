@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morey CPA & Associates | San Clemente CPA Firm</title>
+  <meta name="description" content="Morey CPA & Associates, Inc. — San Clemente CPA firm specializing in small business accounting, tax planning, and outsourced CFO services. Free initial consultation. Call (949) 485-2011.">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://morey-cpa-site.vercel.app">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Morey CPA & Associates | Accounting & Tax Services You Can Count On">
+  <meta property="og:description" content="California CPA firm serving business owners and high net worth individuals. Small business accounting, tax planning, outsourced CFO services. 20+ years experience.">
+  <meta property="og:image" content="https://morey-cpa-site.vercel.app/assets/images/logo.jpg">
+  <meta property="og:url" content="https://morey-cpa-site.vercel.app">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.ico">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Morey CPA & Associates, Inc.",
+    "telephone": "949-485-2011",
+    "email": "jmorey@cpamorey.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "665 Camino De Los Mares, Suite 306",
+      "addressLocality": "San Clemente",
+      "addressRegion": "CA",
+      "postalCode": "92673",
+      "addressCountry": "US"
+    },
+    "url": "https://morey-cpa-site.vercel.app",
+    "image": "https://morey-cpa-site.vercel.app/assets/images/logo.jpg",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "description": "California CPA firm working with business owners and individuals. Accounting, tax planning, outsourced CFO services."
+  }
+  </script>
+
+  <!-- Google Fonts — non-render-blocking with preloads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="https://fonts.gstatic.com/s/merriweather/v30/u-4n0qyriQwlOrhSvowK_l5-eR71Wvf6jVoE.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap"></noscript>
+
+  <!-- Inline critical CSS -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #1e3a5c;
+      --navy-dark: #152a44;
+      --navy-deeper: #0f1f33;
+      --gold: #c9a84c;
+      --gold-dark: #b8943c;
+      --white: #ffffff;
+      --text: #1a2535;
+      --text-light: #4a5568;
+      --bg-light: #f7f8fa;
+      --border: #e2e8f0;
+      --radius: 6px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      line-height: 1.65;
+      background: var(--white);
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* NAV */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: var(--navy);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+    nav {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.85rem 2rem;
+    }
+    .nav-logo img { height: 40px; width: auto; display: block; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.85); font-size: 0.9rem; font-weight: 500;
+      transition: color 0.2s; letter-spacing: 0.02em;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold); color: var(--navy);
+      padding: 0.55rem 1.3rem; border-radius: var(--radius);
+      font-size: 0.9rem; font-weight: 700;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--gold-dark); }
+    .hamburger {
+      display: none; background: none; border: none; cursor: pointer;
+      color: #fff; padding: 4px;
+    }
+    .hamburger svg { width: 26px; height: 26px; }
+
+    /* HERO */
+    .hero {
+      min-height: 100svh;
+      background: linear-gradient(135deg, var(--navy-deeper) 0%, var(--navy) 60%, #2a4f7c 100%);
+      display: flex; align-items: center;
+      padding-top: 70px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23c9a84c' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-inner {
+      max-width: 1200px; margin: 0 auto; padding: 4rem 2rem;
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+    }
+    .hero-content { color: var(--white); }
+    .hero-eyebrow {
+      display: inline-block;
+      background: rgba(201,168,76,0.15); color: var(--gold);
+      border: 1px solid rgba(201,168,76,0.3);
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 0.35rem 1rem; border-radius: 999px;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      line-height: 1.2;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero-desc {
+      font-size: 1.05rem; color: rgba(255,255,255,0.8);
+      margin-bottom: 2rem; max-width: 480px;
+    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .btn-primary {
+      background: var(--gold); color: var(--navy);
+      padding: 0.9rem 2rem; border-radius: var(--radius);
+      font-weight: 700; font-size: 1rem; display: inline-block;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--gold-dark); transform: translateY(-2px); }
+    .btn-outline {
+      border: 2px solid rgba(255,255,255,0.4); color: var(--white);
+      padding: 0.9rem 2rem; border-radius: var(--radius);
+      font-weight: 600; font-size: 1rem; display: inline-block;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.08); }
+    .hero-card {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px; padding: 2.5rem;
+      backdrop-filter: blur(8px);
+    }
+    .hero-card h3 {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: 1.25rem; color: var(--white); margin-bottom: 1.5rem;
+    }
+    .contact-item {
+      display: flex; gap: 0.85rem; align-items: flex-start;
+      margin-bottom: 1.25rem; color: rgba(255,255,255,0.85);
+      font-size: 0.95rem;
+    }
+    .contact-item:last-child { margin-bottom: 0; }
+    .contact-icon {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.25);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+    .contact-icon svg { width: 16px; height: 16px; }
+    .contact-item a { color: var(--gold); font-weight: 600; }
+    .contact-item a:hover { text-decoration: underline; }
+
+    /* SHARED SECTION STYLES */
+    section { padding: 5rem 2rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-eyebrow {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-family: 'Merriweather', Georgia, serif;
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      line-height: 1.2; color: var(--navy); margin-bottom: 1rem;
+    }
+    .section-desc { font-size: 1rem; color: var(--text-light); max-width: 600px; }
+
+    /* FOOTER */
+    footer { background: var(--navy-deeper); color: #94a3b8; }
+    .footer-inner {
+      max-width: 1200px; margin: 0 auto; padding: 4rem 2rem 2rem;
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding-bottom: 2.5rem;
+    }
+    .footer-bottom {
+      background: var(--navy-deeper);
+      text-align: center; padding: 1.5rem 2rem; font-size: 0.8rem;
+      color: rgba(255,255,255,0.75);
+    }
+
+    /* MOBILE NAV */
+    .mobile-nav {
+      position: fixed; inset: 0; z-index: 99;
+      background: var(--navy);
+      display: none; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2.5rem;
+    }
+    .mobile-nav[aria-hidden="false"] { display: flex; }
+    .mobile-nav a {
+      color: var(--white); font-size: 1.3rem; font-weight: 600;
+      transition: color 0.2s;
+    }
+    .mobile-nav a:hover { color: var(--gold); }
+    .mobile-nav .mobile-cta {
+      background: var(--gold); color: var(--navy);
+      padding: 0.8rem 2rem; border-radius: var(--radius);
+      font-weight: 700;
+    }
+    .mobile-nav-close {
+      position: absolute; top: 1.5rem; right: 1.5rem;
+      background: none; border: none; cursor: pointer; color: #fff; padding: 8px;
+    }
+    .mobile-nav-close svg { width: 28px; height: 28px; }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-card { display: none; }
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    }
+    @media (max-width: 640px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: block; }
+      section { padding: 3.5rem 1.5rem; }
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+    }
+  </style>
+
+  <!-- Deferred non-critical CSS -->
+  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/animations.css"></noscript>
+</head>
+<body>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Close navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="#services" tabindex="-1">Services</a>
+    <a href="#industries" tabindex="-1">Industries</a>
+    <a href="#about" tabindex="-1">About</a>
+    <a href="#locations" tabindex="-1">Locations</a>
+    <a href="#contact" tabindex="-1">Contact</a>
+    <a href="#contact" class="mobile-cta" tabindex="-1">Free Consultation</a>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="#" class="nav-logo" aria-label="Morey CPA & Associates home">
+        <img src="assets/images/logo.jpg" alt="Morey CPA & Associates logo" width="200" height="45">
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#locations">Locations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Free Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-eyebrow">San Clemente, California CPA Firm</div>
+          <h1 id="hero-heading">Accounting and Tax Services<br><span>You Can Count On</span></h1>
+          <p class="hero-desc">Morey CPA &amp; Associates, Inc. is a California CPA firm working with business owners and individuals. We form long-lasting professional relationships built on real-world experience.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">Free Initial Consultation</a>
+            <a href="tel:9494852011" class="btn-outline">(949) 485-2011</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <h3>Get in Touch</h3>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .82h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91A16 16 0 0015.1 17.92l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div><a href="tel:9494852011">(949) 485-2011</a><br>San Clemente</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2z"/><polyline points="20,6 12,13 4,6"/></svg>
+            </div>
+            <div><a href="mailto:jmorey@cpamorey.com">jmorey@cpamorey.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            </div>
+            <div>Mon–Fri, 9am–5pm<br>After hours by appointment</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>665 Camino De Los Mares, Suite 306<br>San Clemente, CA 92673</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services-section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">What We Offer</div>
+          <h2 class="section-title" id="services-heading">Comprehensive Accounting &amp; Tax Services</h2>
+          <p class="section-desc">From routine bookkeeping to outsourced CFO services — we provide the full spectrum of accounting and tax solutions for businesses and individuals.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-group reveal">
+            <div class="service-group-header">
+              <div class="service-group-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <h3>Accounting Services</h3>
+            </div>
+            <ul class="service-list">
+              <li>Small Business Accounting</li>
+              <li>Business Valuations</li>
+              <li>High Net Worth Individuals</li>
+              <li>Incorporation Services</li>
+              <li>Outsourced Accounting</li>
+              <li>Outsourced CFO and Controller Services</li>
+              <li>Payroll Services</li>
+              <li>QuickBooks Services</li>
+            </ul>
+          </div>
+          <div class="service-group reveal">
+            <div class="service-group-header">
+              <div class="service-group-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10,9 9,9 8,9"/></svg>
+              </div>
+              <h3>Tax Services</h3>
+            </div>
+            <ul class="service-list">
+              <li>Tax Planning</li>
+              <li>Tax Preparation</li>
+              <li>Business Tax Preparation</li>
+              <li>Income Tax Preparation for Individuals</li>
+              <li>IRS Tax Problem Resolution</li>
+              <li>Multi-State Tax Services</li>
+              <li>State and Local Taxes</li>
+              <li>International Tax Services</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industries -->
+    <section id="industries" class="industries-section" aria-labelledby="industries-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Industry Expertise</div>
+          <h2 class="section-title" id="industries-heading">Specialized Accounting for Your Industry</h2>
+          <p class="section-desc">We understand that different industries have unique financial needs. Our specialized services are designed for the specific challenges you face.</p>
+        </div>
+        <div class="industries-grid">
+          <div class="industry-card reveal">
+            <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+            <h3>Architects &amp; Engineers</h3>
+            <p>Financial management tailored to project-based billing and professional service firms.</p>
+          </div>
+          <div class="industry-card reveal">
+            <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <h3>Dentists</h3>
+            <p>Specialized CPA services for dental practices including practice valuations and tax planning.</p>
+          </div>
+          <div class="industry-card reveal">
+            <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8M8 12h8"/></svg>
+            <h3>Doctors &amp; Healthcare</h3>
+            <p>Accounting and tax strategies for physicians and medical practices of all sizes.</p>
+          </div>
+          <div class="industry-card reveal">
+            <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+            <h3>Real Estate</h3>
+            <p>Tax planning and accounting for real estate investors, agents, and property owners.</p>
+          </div>
+          <div class="industry-card reveal">
+            <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16,8 20,8 23,11 23,16 16,16 16,8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <h3>Self Storage Facilities</h3>
+            <p>Specialized financial management for self storage operators and property managers.</p>
+          </div>
+          <div class="industry-card reveal">
+            <svg class="industry-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            <h3>Veterinary Practices</h3>
+            <p>Accounting services tailored to the unique financial needs of veterinary businesses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content reveal">
+            <div class="section-eyebrow">About the Firm</div>
+            <h2 class="section-title" id="about-heading">A Relationship-First CPA Firm</h2>
+            <p class="about-text">Morey CPA &amp; Associates, Inc. is a California CPA firm working with business owners and individuals. We have years of real world experience providing accounting services for all kinds of small businesses including bookkeeping, tax planning and new business advisory.</p>
+            <p class="about-text" style="margin-top:1rem;">Whether you&apos;re looking for a full package of accounting and bookkeeping solutions for a growing business or annual tax return preparation as an individual, our goal is to form a long-lasting professional relationship.</p>
+          </div>
+          <div class="founder-card reveal">
+            <div class="founder-header">
+              <div class="founder-info">
+                <h3>Jerry H. Morey</h3>
+                <p class="founder-title">CPA, Founder and President</p>
+              </div>
+            </div>
+            <div class="credentials-list">
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>Licensed CPA — 20+ years</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>AICPA Member — 20+ years</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>California Society of CPAs Member — 20+ years</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>Certified Tax Planner (CTP) designation</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>Named CFO of the Year — OC Business Journal &amp; CA Society of CPAs (2010)</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>Former Controller/CFO at Metagenics (grew company $23M → $280M)</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>Current Board Director, Metagenics ($300M Amway subsidiary)</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>Mission Hospital Foundation Board member &amp; Finance Committee</span>
+              </div>
+              <div class="credential-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="20,6 9,17 4,12"/></svg>
+                <span>B.A. Business Administration, Cal State Fullerton</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations -->
+    <section id="locations" class="locations-section" aria-labelledby="locations-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Our Offices</div>
+          <h2 class="section-title" id="locations-heading">Four Convenient Locations</h2>
+          <p class="section-desc">Serving clients throughout Southern California from our offices in San Clemente, Newport Beach, San Diego, and Los Angeles.</p>
+        </div>
+        <div class="locations-grid">
+          <div class="location-card reveal primary-location">
+            <div class="location-badge">Primary Office</div>
+            <h3>San Clemente</h3>
+            <address>
+              665 Camino De Los Mares, Suite 306<br>
+              San Clemente, CA 92673
+            </address>
+            <div class="location-contact">
+              <a href="tel:9494852011">(949) 485-2011</a>
+              <span class="location-fax">Fax: (949) 777-6228</span>
+            </div>
+            <div class="location-hours">Mon–Fri, 9am–5pm · After hours by appointment</div>
+          </div>
+          <div class="location-card reveal">
+            <h3>Newport Beach</h3>
+            <address>
+              4590 MacArthur Boulevard, Suite 500<br>
+              Newport Beach, CA 92660
+            </address>
+            <div class="location-contact">
+              <a href="tel:9497595626">(949) 759-5626</a>
+            </div>
+          </div>
+          <div class="location-card reveal">
+            <h3>San Diego</h3>
+            <address>
+              402 West Broadway, Suite 400<br>
+              San Diego, CA 92101
+            </address>
+            <div class="location-contact">
+              <a href="tel:6197829131">(619) 782-9131</a>
+            </div>
+          </div>
+          <div class="location-card reveal">
+            <h3>Los Angeles</h3>
+            <address>
+              11400 West Olympic Blvd, Suite 200<br>
+              Los Angeles, CA 90064
+            </address>
+            <div class="location-contact">
+              <a href="tel:3107967811">(310) 796-7811</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="section-eyebrow">Free Initial Consultation</div>
+            <h2 class="section-title" id="contact-heading">Let&apos;s Start a Conversation</h2>
+            <p class="section-desc">Ready to work with a CPA who brings real-world business experience? Reach out for a free initial consultation.</p>
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .82h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91A16 16 0 0015.1 17.92l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:9494852011">(949) 485-2011</a>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2z"/><polyline points="20,6 12,13 4,6"/></svg>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:jmorey@cpamorey.com">jmorey@cpamorey.com</a>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                <div>
+                  <strong>Hours</strong>
+                  <span>Mon–Fri, 9am–5pm<br>After hours by appointment</span>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong>Primary Office</strong>
+                  <span>665 Camino De Los Mares, Suite 306<br>San Clemente, CA 92673</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" action="https://formspree.io/f/xyzformspree" method="POST">
+              <h3>Send Us a Message</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="first-name" name="first_name" required placeholder="John">
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="last-name" name="last_name" required placeholder="Smith">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="john@example.com">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(949) 555-0100">
+              </div>
+              <div class="form-group">
+                <label for="service">Service of Interest</label>
+                <select id="service" name="service">
+                  <option value="">Select a service...</option>
+                  <option>Small Business Accounting</option>
+                  <option>Tax Planning</option>
+                  <option>Tax Preparation</option>
+                  <option>Outsourced CFO / Controller</option>
+                  <option>Business Valuations</option>
+                  <option>Payroll Services</option>
+                  <option>IRS Tax Problem Resolution</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" required rows="4" placeholder="Tell us about your accounting and tax needs..."></textarea>
+              </div>
+              <button type="submit" class="form-submit">Request Free Consultation</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo.jpg" alt="Morey CPA & Associates" width="160" height="36" loading="lazy">
+        <p style="margin-top:1rem;font-size:0.875rem;line-height:1.6;">California CPA firm serving business owners and individuals throughout Southern California. Four convenient office locations.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/cpamorey" rel="noopener noreferrer" target="_blank" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://twitter.com/cpamorey" rel="noopener noreferrer" target="_blank" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/cpamorey" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 110-4 2 2 0 010 4z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Small Business Accounting</a></li>
+          <li><a href="#services">Tax Planning</a></li>
+          <li><a href="#services">Tax Preparation</a></li>
+          <li><a href="#services">Outsourced CFO</a></li>
+          <li><a href="#services">Payroll Services</a></li>
+          <li><a href="#services">Business Valuations</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="#industries">Dentists</a></li>
+          <li><a href="#industries">Doctors</a></li>
+          <li><a href="#industries">Real Estate</a></li>
+          <li><a href="#industries">Self Storage</a></li>
+          <li><a href="#industries">Veterinary</a></li>
+          <li><a href="#industries">Architects &amp; Engineers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address style="font-style:normal;font-size:0.875rem;line-height:1.7;">
+          665 Camino De Los Mares, Suite 306<br>
+          San Clemente, CA 92673<br>
+          <a href="tel:9494852011">(949) 485-2011</a><br>
+          <a href="mailto:jmorey@cpamorey.com">jmorey@cpamorey.com</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Morey CPA &amp; Associates, Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
